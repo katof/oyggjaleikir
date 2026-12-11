@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oyggjaleikir 2027 – undirvísingartilfar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stilur.css">
+</head>
+<body data-deild="a">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Tjaldur á flogi (egin tekning) -->
+    <symbol id="tjaldur" viewBox="0 0 60 40">
+      <path d="M22 21 L4 6 Q16 8 30 17 Z" fill="#111"/>
+      <path d="M26 20 Q34 2 50 1 Q44 12 36 21 Z" fill="#111"/>
+      <path d="M27 18 Q36 8 46 4 Q41 12 35 19 Z" fill="#fff"/>
+      <ellipse cx="29" cy="24" rx="15" ry="7" fill="#111"/>
+      <path d="M17 26 Q29 34 42 26 Q30 29 17 26Z" fill="#fff"/>
+      <circle cx="44" cy="20" r="5.5" fill="#111"/>
+      <circle cx="45.5" cy="19" r="1.3" fill="#e4002b"/>
+      <path d="M48.5 19.5 L60 23 L48.5 22.5Z" fill="#f26a1b"/>
+      <path d="M14 25 L3 27 L14 28Z" fill="#111"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <svg class="bylgjur" id="bylgjur" viewBox="0 0 1400 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="hero-inni">
+    <div class="hero-tekstur">
+      <p class="yvir">Betri Oyggjaleikir í Føroyum · 3.–9. juli 2027</p>
+      <h1>Oyggjaleikir 2027</h1>
+      <p class="inngangur">Undirvísingartilfar til grunddeild, miðdeild og hádeild. Uppgávurnar verða gjørdar á pappíri. Kortið, tíðarlinjan og heiðursmerkjatalvan eru til talvuna í flokshølinum.</p>
+      <p class="teljari"><span id="dagar">–</span> <span id="dagar-ord">dagar eftir</span></p>
+    </div>
+    <figure class="hero-klipp">
+      <img src="myndir/klipp-1.png" alt="Klipp, tjaldrið, sum er maskottur á oyggjaleikunum 2027">
+    </figure>
+  </div>
+</header>
+
+<nav class="deildir" aria-label="Vel deild">
+  <div class="deildir-inni">
+    <span class="deildir-heiti">Vel deild</span>
+    <button type="button" data-deild="g">Grunddeild</button>
+    <button type="button" data-deild="m">Miðdeild</button>
+    <button type="button" data-deild="h">Hádeild</button>
+    <button type="button" data-deild="a" class="valt">Allar deildir</button>
+  </div>
+</nav>
+
+<main>
+
+<section id="oyggjar" class="teigur">
+  <div class="teigur-hovd">
+    <h2>Oyggjarnar</h2>
+    <p>Vel eina oyggj og síggj, hvar hon liggur, og hvussu langt Klipp skal flúgva úr Føroyum.</p>
+  </div>
+  <div class="oyggjaval" id="oyggjaval"></div>
+  <div class="kort-net">
+    <div class="kort kort-kula">
+      <h3>Heimurin</h3>
+      <svg id="kort-kula" viewBox="0 0 620 620" role="img" aria-label="Heimskort við oyggjunum"></svg>
+    </div>
+    <div class="kort kort-evropa">
+      <h3>Norðurevropa</h3>
+      <svg id="kort-evropa" viewBox="0 0 760 612" role="img" aria-label="Kort av Norðurevropa við oyggjunum"></svg>
+    </div>
+    <aside class="oyggjakort" id="oyggjakort" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section id="uppgavur" class="teigur litur">
+  <div class="teigur-hovd">
+    <h2>Uppgávur á pappíri</h2>
+    <p>Næmingaørkini eru uttan svar og eru gjørd til A3. Svarini standa í lærarafíluni. Deildirnar eru eitt uppskot.</p>
+    <a class="knottur ljosur" href="A89695_Nam_Undirvisingartilfar_um_OYL27_korr6.pdf" id="laerarafila">Lærarafílan við svarum (PDF)</a>
+  </div>
+  <div class="uppgavunet" id="uppgavunet"></div>
+</section>
+
+<section id="tidarlinja" class="teigur" data-deildir="mh">
+  <div class="teigur-hovd">
+    <h2>Nær vóru leikirnir hvar?</h2>
+    <p>Tá ið næmingarnir hava sett árstølini á arkið, kann flokkurin kanna svarini her. Trýst á ein kassa fyri at síggja árstalið.</p>
+    <button type="button" class="knottur" id="tl-skift">Vís árstølini</button>
+  </div>
+  <ol class="tl" id="tl"></ol>
+  <div class="tl-gata" id="tl-gata">
+    <p><strong>Einastaðni eru fýra ár ímillum oyggjaleikirnar.</strong> Hvat árstal er dottið burturímillum? Og hví man tað vera?</p>
+    <button type="button" class="knottur" id="tl-svar-knottur">Vís svarið</button>
+    <p class="tl-svar" id="tl-svar" hidden>Árstalið er 2021. Oyggjaleikirnir í Guernsey vórðu útsettir til 2023 vegna koronafarsóttina.</p>
+  </div>
+</section>
+
+<section id="sammeting" class="teigur litur" data-deildir="mh">
+  <div class="teigur-hovd">
+    <h2>Sammet oyggjarnar</h2>
+    <p>Somu tøl sum á oyggjatrumfunum. Vel, hvat súlurnar skulu vísa.</p>
+  </div>
+  <div class="sm-val" id="sm-val" role="group" aria-label="Vel tal">
+    <button type="button" data-mat="folk" class="valt">Fólkatal</button>
+    <button type="button" data-mat="stodd">Stødd</button>
+    <button type="button" data-mat="hm">Heiðursmerki í 2025</button>
+    <button type="button" data-mat="hmfolk" data-deildir="h">Heiðursmerki fyri hvørjar 10 000 íbúgvar</button>
+    <label class="sm-gron" id="sm-gron-label" hidden><input type="checkbox" id="sm-gron"> Uttan Grønland</label>
+  </div>
+  <p class="sm-spurningur" id="sm-spurningur"></p>
+  <div class="sm-sulur" id="sm-sulur"></div>
+</section>
+
+<section id="floksleikir" class="teigur">
+  <div class="teigur-hovd">
+    <h2>Floksleikir</h2>
+    <p>Býtið flokkin í lið. Hvørt lið velur eina oyggj. Lærarin gevur heiðursmerki, so hvørt sum liðini vinna, og talvan telur saman.</p>
+  </div>
+  <div class="fl-legg">
+    <label for="fl-oyggj">Oyggj</label>
+    <select id="fl-oyggj"></select>
+    <button type="button" class="knottur" id="fl-legg">Legg afturat</button>
+    <button type="button" class="knottur ljosur" id="fl-byrja">Byrja umaftur</button>
+  </div>
+  <table class="fl-talva">
+    <thead><tr><th class="fl-nr"></th><th>Lið</th><th class="g">Gull</th><th class="s">Silvur</th><th class="b">Bronsa</th><th>Tilsamans</th><th></th></tr></thead>
+    <tbody id="fl-kropp"></tbody>
+  </table>
+  <p class="fl-tomt" id="fl-tomt">Einki lið er valt enn.</p>
+</section>
+
+<section id="soga" class="teigur soga" data-deildir="g">
+  <div class="teigur-hovd">
+    <h2>Klipp droymir stórar dreymar</h2>
+    <p>Søga eftir Sissal Kjartansdóttir Kristiansen.</p>
+  </div>
+  <div class="soga-inni" id="soga-inni"></div>
+</section>
+
+</main>
+
+<footer class="botnur">
+  <p>Skúlatilfar um oyggjaleikir · Nám og Ítróttasamband Føroya 2027 · Upprunaheiti: Island Games School Resource</p>
+  <p>Fyrsta skitsa til heimasíðu. Landalinjurnar á kortunum eru úr Natural Earth.</p>
+</footer>
+
+<script src="kort.js"></script>
+<script src="soga.js"></script>
+<script src="data.js"></script>
+<script src="oyl.js"></script>
+</body>
+</html>

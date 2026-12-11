@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oyggjaleikir 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stilur.css">
+</head>
+<body>
+
+<header class="hero">
+  <svg class="bylgjur" id="bylgjur" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+
+  <div class="hero-inni">
+    <div class="hero-tekstur">
+      <p class="yvir">Betri Oyggjaleikir í Føroyum · 3.–9. juli 2027</p>
+      <h1>Oyggja&shy;leikir 2027</h1>
+      <p class="teljari"><span id="dagar">–</span> <span id="dagar-ord">dagar eftir</span></p>
+
+      <article class="oyggjakort" id="oyggjakort" aria-live="polite"></article>
+
+      <p class="ferd"><span id="km">0</span> km hevur Klipp flogið<br><span id="vitjad">1</span> av 24 oyggjum vitjaðar</p>
+    </div>
+
+    <div class="knottur-pallur">
+      <div class="knottur-rammi" id="knottur-rammi">
+        <canvas id="knottur" aria-label="Jarðarknøttur við oyggjunum, sum eru við í oyggjaleikunum"></canvas>
+        <div class="klipp" id="klipp" aria-hidden="true">
+          <div class="klipp-bobla" id="klipp-bobla"></div>
+          <div class="klipp-snu"><img class="klipp-fuglur" id="klipp-fuglur" src="myndir/klipp-flyg.png" alt=""></div>
+        </div>
+      </div>
+      <p class="knottur-hjalp">Vel eina oyggj, so flýgur Klipp hagar. Tak í jarðarknøttin og snara honum.</p>
+    </div>
+  </div>
+
+  <div class="oyggjarond">
+    <div class="oyggjaval" id="oyggjaval"></div>
+  </div>
+</header>
+
+<main>
+<section class="tilfar" id="tilfar">
+  <div class="tilfar-hovd">
+    <img class="tilfar-klipp" src="myndir/klipp-3.png" alt="Klipp, tjaldrið, sum er maskottur á oyggjaleikunum 2027">
+    <div>
+      <h2>Undirvísingartilfar</h2>
+    </div>
+  </div>
+  <p class="domi">Her eru allar uppgávurnar í tilfarinum. Dragið tær í ta deildina, har tær hóska. Tit kunnu eisini trýsta á eina uppgávu og síðani á eina deild.</p>
+  <div class="so-knottar">
+    <button type="button" id="so-domi">Vís eitt dømi</button>
+    <button type="button" id="so-byrja">Byrja umaftur</button>
+    <button type="button" id="so-avrita">Avrita býtið</button>
+  </div>
+  <div class="pulja sleppa" data-stad="o">
+    <h3>Ikki sorterað</h3>
+    <div class="spjold"></div>
+    <p class="tom-tekstur">Allar uppgávurnar eru sorteraðar.</p>
+  </div>
+  <div class="deildir">
+    <article class="deild d1 sleppa" id="grunddeild" data-stad="g">
+      <h3>Grunddeild</h3>
+      <div class="plass"><div class="spjold"></div><p class="tom-tekstur">Her kunnu tit seta tilfar til grunddeild inn.</p></div>
+    </article>
+    <article class="deild d2 sleppa" id="middeild" data-stad="m">
+      <h3>Miðdeild</h3>
+      <div class="plass"><div class="spjold"></div><p class="tom-tekstur">Her kunnu tit seta tilfar til miðdeild inn.</p></div>
+    </article>
+    <article class="deild d3 sleppa" id="hadeild" data-stad="h">
+      <h3>Hádeild</h3>
+      <div class="plass"><div class="spjold"></div><p class="tom-tekstur">Her kunnu tit seta tilfar til hádeild inn.</p></div>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="botnur">
+  <p>Skúlatilfar um oyggjaleikir · Nám og Ítróttasamband Føroya 2027</p>
+  <p>Fyrsta skitsa til heimasíðu. Landalinjurnar á jarðarknøttinum eru úr Natural Earth.</p>
+</footer>
+
+<script src="heimur.js"></script>
+<script src="data.js"></script>
+<script src="oyl.js"></script>
+</body>
+</html>
